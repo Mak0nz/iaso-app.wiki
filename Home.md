@@ -30,6 +30,7 @@ Download Iaso today and take charge of your health!
 # Table of Contents
 - [Table of Contents](#table-of-contents)
   - [Installation](#installation)
+  - [Privacy Policy](https://github.com/Mak0nz/iaso-app/wiki/Privacy-Policy)
   - [License](#license)
 
 
