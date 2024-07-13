@@ -1,5 +1,3 @@
-# Privacy Policy
-
 This privacy policy applies to the Iaso app (hereby referred to as "Application") for mobile devices that was created by Szesztai Benedek (hereby referred to as "Service Provider") as an Open Source service. This service is intended for use "AS IS".
 
 ## Information Collection and Use
